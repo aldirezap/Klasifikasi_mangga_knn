@@ -28,7 +28,7 @@ for i in fitur_bentuk:
     sheet.write(0,kolom,i)
     kolom+=1
 
-
+#kolom
 # Kolom fitur hsv
 fitur_hsv = ['hue','saturation','values']
 for i in fitur_hsv:
